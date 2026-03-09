@@ -15,11 +15,13 @@
 # Frontend (Next.js / Node)
 # =========================
 frontend/node_modules/
+frontend/.pnpm-store/
 frontend/.next/
 frontend/out/
 frontend/build/
 
 # dependencies & package managers
+
 .pnp
 .pnp.*
 .yarn/*
